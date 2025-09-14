@@ -81,8 +81,8 @@ export default function BookstoreInventoryApp() {
     <>
       <header className="header">
         <div className="container header-inner">
-          <a className="brand" href="#"><span className="dot" aria-hidden="true"></span> Bookstore Inventory</a>
-          <small className="muted">LocalStorage • React 18</small>
+          <a className="brand" href="#"><span className="dot" aria-hidden="true"></span> Dollar's Bookstore</a>
+          <small className="muted">my local Store</small>
         </div>
       </header>
 
@@ -131,7 +131,7 @@ export default function BookstoreInventoryApp() {
       </main>
 
       <footer className="container footer">
-        <small>&copy; {new Date().getFullYear()} — Bookstore Inventory (student project)</small>
+        <small>&copy; {new Date().getFullYear()} — Welcome to Dollar's Store</small>
       </footer>
     </>
   )
